@@ -1,6 +1,6 @@
 import { AnnaAppRuntime } from "/static/anna-apps/_sdk/latest/index.js";
 
-const TOOL_ID = "tool-dev-enterprise-support-agent";
+const TOOL_ID = "tool-amankhan1009-enterprise-support-agent-tcsnwrrh";
 const STORAGE_KEY = "enterprise-support-agent:threads";
 
 let anna = null;
