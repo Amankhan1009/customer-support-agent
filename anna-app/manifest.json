@@ -1,0 +1,32 @@
+{
+  "schema": 4,
+  "required_executas": [
+    {
+      "tool_id": "tool-dev-enterprise-support-agent"
+    }
+  ],
+  "tags": ["enterprise-support-agent", "customer-support", "langgraph", "hitl"],
+  "ui": {
+    "bundle": {
+      "format": "static-spa",
+      "entry": "index.html",
+      "external_origins": []
+    },
+    "views": [
+      {
+        "name": "main",
+        "title": "Enterprise Support Agent",
+        "default": true,
+        "default_size": { "w": 720, "h": 640 },
+        "min_size": { "w": 360, "h": 420 }
+      }
+    ],
+    "csp_overrides": {},
+    "state_merge": "last_writer_wins"
+  },
+  "dev": {
+    "fixtures": ["fixtures/*.jsonl"],
+    "seed_storage": {},
+    "user_id": 1
+  }
+}

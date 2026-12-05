@@ -1,0 +1,2 @@
+[console_scripts]
+tool-dev-enterprise-support-agent = enterprise_support_agent_plugin:main

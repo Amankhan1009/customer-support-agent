@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-dev-enterprise-support-agent"
+version = "0.1.0"
+description = "LangGraph Executa for the enterprise-support-agent Anna App"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "langchain-core",
+    "langchain-groq",
+    "pydantic",
+    "python-dotenv",
+]
+
+[project.scripts]
+"tool-dev-enterprise-support-agent" = "enterprise_support_agent_plugin:main"
+
+[tool.setuptools]
+py-modules = ["enterprise_support_agent_plugin"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["graph*", "workflows*", "routers*", "nodes*", "schemas*", "config*"]

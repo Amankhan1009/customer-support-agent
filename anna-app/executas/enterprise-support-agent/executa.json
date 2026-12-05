@@ -1,0 +1,9 @@
+{
+  "slug": "enterprise-support-agent",
+  "name": "enterprise-support-agent",
+  "version": "0.1.0",
+  "executa_type": "tool",
+  "description": "Stateful LangGraph Customer Support Agent with hybrid routing, Billing/Technical/Account/General subgraphs, and Human-in-the-Loop approvals.",
+  "tool_id": "tool-dev-enterprise-support-agent",
+  "type": "python"
+}

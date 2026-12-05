@@ -1,0 +1,6 @@
+{
+  "name": "enterprise-support-agent",
+  "tagline": "Stateful AI customer support with hybrid routing, domain subgraphs, and Human-in-the-Loop approvals",
+  "description": "An end-to-end customer support resolution workflow powered by LangGraph. Routes billing, technical, account, and general inquiries through specialized subgraphs, tracks multi-entity context across turns, and pauses sensitive escalations via interrupt() for human confirmation before completing.",
+  "category": "productivity"
+}

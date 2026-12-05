@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: tool-dev-enterprise-support-agent
+Version: 0.1.0
+Summary: LangGraph Executa for the enterprise-support-agent Anna App
+Requires-Python: >=3.10
+Requires-Dist: langgraph
+Requires-Dist: langgraph-checkpoint-sqlite
+Requires-Dist: langchain-core
+Requires-Dist: langchain-groq
+Requires-Dist: pydantic
+Requires-Dist: python-dotenv
